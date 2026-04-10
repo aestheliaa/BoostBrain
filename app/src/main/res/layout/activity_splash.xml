@@ -56,10 +56,10 @@
         android:layout_height="41dp"
         android:layout_marginBottom="36dp"
         android:background="@drawable/button_letsgo"
-        android:text="Let's Go"
+        android:text="Mulai"
         android:textAlignment="center"
         android:textColor="@color/white"
-        android:textSize="16sp"
+        android:textSize="18sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

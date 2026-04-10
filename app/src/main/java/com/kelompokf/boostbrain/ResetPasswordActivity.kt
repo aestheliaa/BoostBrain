@@ -32,13 +32,26 @@ class ResetPasswordActivity : AppCompatActivity() {
         }
 
         val btnSendCode = findViewById<Button>(R.id.btnSendCode)
+        val etEmail = findViewById<android.widget.EditText>(R.id.etEmail)
 
         btnSendCode.setOnClickListener {
+            val inputEmail = etEmail.text.toString().trim()
+            
+            if (inputEmail.isEmpty()) {
+                etEmail.error = "Email tidak boleh kosong"
+                etEmail.requestFocus()
+                return@setOnClickListener
+            }
+            
+            if (!android.util.Patterns.EMAIL_ADDRESS.matcher(inputEmail).matches()) {
+                etEmail.error = "Format email tidak valid"
+                etEmail.requestFocus()
+                return@setOnClickListener
+            }
 
             val dialog = Dialog(this)
             dialog.setContentView(R.layout.dialog_reset_success)
             dialog.setCancelable(true)
-
             dialog.show()
         }
     }

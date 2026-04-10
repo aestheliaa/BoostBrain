@@ -21,6 +21,14 @@ class SplashActivity : AppCompatActivity() {
             insets
         }
 
+        // Jika sudah login, langsung ke Home
+        val session = SessionManager(this)
+        if (session.isLoggedIn()) {
+            startActivity(Intent(this, HomeActivity::class.java))
+            finish()
+            return
+        }
+
         val btnLetsGo = findViewById<Button>(R.id.btnLetsGo)
 
         btnLetsGo.setOnClickListener {

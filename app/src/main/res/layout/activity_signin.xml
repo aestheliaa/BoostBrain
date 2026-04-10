@@ -58,7 +58,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Sign In"
+                android:text="Masuk"
                 android:textColor="#4A90E2"
                 android:textSize="32sp"
                 android:fontFamily="@font/bold" />
@@ -68,7 +68,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
-                android:text="Email/Username"
+                android:text="Masukkan Email"
                 android:textColor="#2F80C7" />
 
             <!-- Email Input -->
@@ -77,7 +77,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:background="@drawable/edittext_background"
-                android:hint="example@gmail.com"
+                android:hint="contoh@gmail.com"
                 android:padding="12dp" />
 
             <!-- Password Label -->
@@ -85,7 +85,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:text="Password"
+                android:text="Kata Sandi"
                 android:textColor="#2F80C7" />
 
             <!-- Password Input -->
@@ -105,7 +105,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="end"
                 android:layout_marginTop="8dp"
-                android:text="Forgot Password?"
+                android:text="Lupa Kata Sandi?"
                 android:textColor="#2F80C7"/>
 
             <!-- Sign In Button -->
@@ -115,7 +115,7 @@
                 android:layout_height="55dp"
                 android:layout_marginTop="24dp"
                 android:background="@drawable/button_signin"
-                android:text="SIGN IN"
+                android:text="Masuk"
                 android:textColor="@android:color/white"
                 android:textSize="18sp"
                 android:fontFamily="@font/bold" />
@@ -127,7 +127,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:layout_marginTop="16dp"
-                android:text="Need an account? Sign Up"
+                android:text="Belum memiliki akun? Daftar"
                 android:textColor="#2F80C7"
                 android:textStyle="bold"/>
 

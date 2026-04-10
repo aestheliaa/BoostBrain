@@ -1,12 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Brand Colors -->
+    <color name="primary_blue">#2F80C7</color>
+    <color name="primary_blue_dark">#1A5FAB</color>
+    <color name="dark_navy">#0D2A5C</color>
+
+    <!-- Screen Backgrounds -->
+    <color name="bg_screen">#F2F5F8</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_blue_light">#EBF3FF</color>
+    <color name="bg_yellow_light">#FEF3C7</color>
+    <color name="bg_red_light">#FEE2E2</color>
+
+    <!-- Text -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_label">#9CA3AF</color>
+    <color name="text_blue">#2F80C7</color>
+    <color name="text_red">#EF4444</color>
+    <color name="text_yellow">#D97706</color>
+    <color name="text_green">#10B981</color>
+
+    <!-- Accent -->
+    <color name="gold">#F5A623</color>
+    <color name="border_light">#E5E7EB</color>
+
+    <!-- Legacy (keep for existing screens) -->
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
     <color name="purple_700">#FF3700B3</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="primary_blue">#4A90E2</color>
-    <color name="primary_blue_dark">#357ABD</color>
 </resources>
