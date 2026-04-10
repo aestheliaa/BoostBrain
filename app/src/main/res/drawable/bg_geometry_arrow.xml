@@ -1,0 +1,8 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <vector android:width="80dp" android:height="80dp" android:viewportWidth="80" android:viewportHeight="80">
+            <path android:fillColor="#E6E9EC" android:pathData="M0,80L40,40L80,80Z"/>
+            <path android:fillColor="#E6E9EC" android:pathData="M80,0L40,40L80,80Z"/>
+        </vector>
+    </item>
+</layer-list>

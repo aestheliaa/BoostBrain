@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f6f9fc">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:id="@+id/llTopBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="20dp"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back_arrow"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BoostBrain"
+            android:textColor="#005db9"
+            android:textSize="20sp"
+            android:fontFamily="@font/bold"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end"
+            android:layout_marginEnd="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="POIN KAMU"
+                android:textSize="8sp"
+                android:fontFamily="@font/bold"
+                android:textColor="#8898aa"/>
+            <TextView
+                android:id="@+id/txtXP"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 XP"
+                android:textSize="14sp"
+                android:fontFamily="@font/bold"
+                android:textColor="#005eb8"/>
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_pill_active">
+            <TextView
+                android:id="@+id/txtUserInitials"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="U"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:fontFamily="@font/bold"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/llTopBar"
+        app:layout_constraintBottom_toTopOf="@id/bottomNav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:clipToPadding="false"
+        android:paddingBottom="30dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp">
+
+            <!-- Title Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LANGKAH 3 DARI 3"
+                android:textColor="#005eb8"
+                android:textSize="11sp"
+                android:fontFamily="@font/bold"
+                android:letterSpacing="0.1"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Siap Untuk Tantangan?"
+                android:textColor="#212121"
+                android:textSize="28sp"
+                android:fontFamily="@font/bold"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pilih tingkat kesulitan untuk memulai kuis. Semakin sulit, semakin besar poin yang kamu dapatkan!"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="4dp"/>
+
+            <!-- Mudah Card -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cardEasy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_quiz_card_unselected"
+                android:elevation="4dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="20dp"
+                    android:gravity="center_vertical"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <FrameLayout
+                        android:id="@+id/iconFrameEasy"
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:background="@drawable/bg_icon_box_light_blue">
+                        <ImageView
+                            android:id="@+id/iconEasy"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_smile_blue"
+                            android:layout_gravity="center"/>
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="16dp">
+                        <TextView
+                            android:id="@+id/titleEasy"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Mudah"
+                            android:textColor="#212121"
+                            android:textSize="18sp"
+                            android:fontFamily="@font/bold"/>
+                        <TextView
+                            android:id="@+id/descEasy"
+                            android:layout_width="150dp"
+                            android:layout_height="wrap_content"
+                            android:text="Cocok untuk pemanasan materi dasar."
+                            android:textColor="#757575"
+                            android:textSize="12sp"
+                            android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal|end">
+                        <TextView
+                            android:id="@+id/xpTextEasy"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+50 XP"
+                            android:textColor="#005db9"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/bold"/>
+                        <TextView
+                            android:id="@+id/lblPerEasy"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="per\njawaban"
+                            android:textColor="#9E9E9E"
+                            android:textSize="10sp"
+                            android:textAlignment="viewEnd"
+                            android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/badgeEasy"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/bg_check_badge_overlap"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="-8dp"
+                    android:layout_marginEnd="-8dp"
+                    android:visibility="gone"
+                    android:elevation="10dp"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Sedang Card (Selected manually in Kotlin to mimic layout bounds natively) -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cardMedium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_quiz_card_selected"
+                android:elevation="6dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:clipChildren="false"> <!-- Allows badge to spill over -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="20dp"
+                    android:gravity="center_vertical"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <FrameLayout
+                        android:id="@+id/iconFrameMedium"
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:background="@drawable/bg_icon_box_trans_white">
+                        <ImageView
+                            android:id="@+id/iconMedium"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_graduation_cap"
+                            android:layout_gravity="center"
+                            android:tint="#FFFFFF"/>
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="16dp">
+                        <TextView
+                            android:id="@+id/titleMedium"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sedang"
+                            android:textColor="#002159"
+                            android:textSize="18sp"
+                            android:fontFamily="@font/bold"/>
+                        <TextView
+                            android:id="@+id/descMedium"
+                            android:layout_width="160dp"
+                            android:layout_height="wrap_content"
+                            android:text="Tantangan standar tingkat SMP."
+                            android:textColor="#184e9c"
+                            android:textSize="12sp"
+                            android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal|end">
+                        <TextView
+                            android:id="@+id/xpTextMedium"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+100 XP"
+                            android:textColor="#FFFFFF"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/bold"/>
+                        <TextView
+                            android:id="@+id/lblPerMedium"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="per\njawaban"
+                            android:textColor="#184e9c"
+                            android:textSize="10sp"
+                            android:textAlignment="viewEnd"
+                            android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/badgeMedium"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/bg_check_badge_overlap"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="-8dp"
+                    android:layout_marginEnd="-8dp"
+                    android:elevation="10dp"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Sulit Card -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cardHard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_quiz_card_unselected"
+                android:elevation="4dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="20dp"
+                    android:gravity="center_vertical"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <FrameLayout
+                        android:id="@+id/iconFrameHard"
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:background="@drawable/bg_icon_box_soft_orange">
+                        <ImageView
+                            android:id="@+id/iconHard"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_brain_orange"
+                            android:layout_gravity="center"/>
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="16dp">
+                        <TextView
+                            android:id="@+id/titleHard"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sulit"
+                            android:textColor="#212121"
+                            android:textSize="18sp"
+                            android:fontFamily="@font/bold"/>
+                        <TextView
+                            android:id="@+id/descHard"
+                            android:layout_width="160dp"
+                            android:layout_height="wrap_content"
+                            android:text="Uji pemahaman mendalam kamu."
+                            android:textColor="#757575"
+                            android:textSize="12sp"
+                            android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal|end">
+                        <TextView
+                            android:id="@+id/xpTextHard"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+250 XP"
+                            android:textColor="#B77B13"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/bold"/>
+                        <TextView
+                            android:id="@+id/lblPerHard"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="per\njawaban"
+                            android:textColor="#9E9E9E"
+                            android:textSize="10sp"
+                            android:textAlignment="viewEnd"
+                            android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/badgeHard"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/bg_check_badge_overlap"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="-8dp"
+                    android:layout_marginEnd="-8dp"
+                    android:visibility="gone"
+                    android:elevation="10dp"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Tips Belajar Banner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/bg_tips_banner"
+                android:orientation="horizontal"
+                android:padding="20dp"
+                android:elevation="2dp"
+                android:gravity="center_vertical">
+                
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tips Belajar"
+                        android:textColor="#395A7E"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/bold"/>
+                    <TextView
+                        android:layout_width="160dp"
+                        android:layout_height="wrap_content"
+                        android:text="Siswa yang memilih tingkat **Sedang** memiliki tingkat retensi ingatan 40% lebih tinggi."
+                        android:textColor="#859CB1"
+                        android:textSize="11sp"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <FrameLayout
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="@drawable/bg_placeholder_3d"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnMulaiKuis"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:backgroundTint="#005db9"
+                app:cornerRadius="12dp"
+                android:text="Lanjutkan Kuis"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:fontFamily="@font/bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="32dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Dengan menekan tombol, Anda akan memulai kuis 15 menit."
+                android:textSize="10sp"
+                android:textColor="#9E9E9E"
+                android:textAlignment="center"
+                android:layout_marginTop="16dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Nav (Quiz Active) -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:background="#ffffff"
+        android:orientation="horizontal"
+        android:elevation="20dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingHorizontal="8dp">
+
+        <LinearLayout
+            android:id="@+id/navHome"
+            android:clickable="true"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_nav_home" android:tint="#E0E0E0"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BERANDA" android:textSize="8sp" android:textStyle="bold" android:textColor="#E0E0E0" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1.3"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_pill_active">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_nav_quiz_active" android:tint="@android:color/white"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="KUIZ" android:textSize="9sp" android:textColor="@android:color/white" android:layout_marginTop="2dp" android:fontFamily="@font/bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_nav_stats" android:tint="#E0E0E0"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="STATISTIK" android:textSize="8sp" android:textColor="#E0E0E0" android:layout_marginTop="4dp" android:fontFamily="@font/bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_nav_rank" android:tint="#E0E0E0"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PERINGKAT" android:textSize="8sp" android:textColor="#E0E0E0" android:layout_marginTop="4dp" android:fontFamily="@font/bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navProfile"
+            android:clickable="true"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_nav_profile" android:tint="#E0E0E0"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PROFIL" android:textSize="8sp" android:textColor="#E0E0E0" android:layout_marginTop="4dp" android:fontFamily="@font/bold"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
